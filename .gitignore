@@ -1,0 +1,10 @@
+.pio
+.vscode
+.cache
+lib/
+*.o
+*.a
+*.elf
+*.bin
+*.map
+*.hex
